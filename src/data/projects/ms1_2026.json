@@ -4,7 +4,7 @@
       "Catie Taras"
     ],
     "category": [
-      "Major Studio 1"
+      "ms1"
     ],
     "description": "This project examines how long Revolutionary War widows waited to receive pension benefits and the factors influencing those delays. Using transcriptions of 78,745 Revolutionary War pension files from the National Archives, the project identifies 8,368 files containing benefit start and certificate dates, including 1,427 that could be matched to an application date. Plots illustrate the retrospective period covered by pension benefits and the time between application and certificate issuance, and a map of milestones shows key moments in the life of the widows and the laws that governed their applications.",
     "image": [
@@ -29,7 +29,7 @@
       "Bernat Saiz"
     ],
     "category": [
-      "Major Studio 1"
+      "ms1"
     ],
     "description": "This project explores shifts in colonial identity and political language during the American Revolution (1770–1783) through the analysis of colonial newspapers. Using the Revolution Crossroads datasets from the Smithsonian Institution and the Library of Congress, it tracks word frequencies across 4,167 issues of 34 newspapers on a monthly basis. The project examines changing references to British and American identities, as well as the language of reconciliation, independence, and national identity, extending the analysis beyond 1775. An interactive archive allows readers to explore the newspaper texts and search for additional terms. Results remain preliminary and have not yet been validated through manual review of sample texts.",
     "image": [
@@ -54,7 +54,7 @@
       "Trisha Mohite"
     ],
     "category": [
-      "Major Studio 1"
+      "ms1"
     ],
     "description": "This project applies machine learning to 1,833 Revolutionary-era silhouettes from the Smithsonian’s collections, identifying six clusters based on visual similarities in shape. The resulting classifications are presented through an interactive memory game that invites users to explore patterns, compare silhouettes, and discover visual relationships through play.",
     "image": [
@@ -79,7 +79,7 @@
       "Haolong Hou"
     ],
     "category": [
-      "Major Studio 1"
+      "ms1"
     ],
     "description": "This project visualizes the circulation of stories across early American newspapers from 1770 to 1810, transforming 77,793 scanned pages from 110 newspapers into an interactive night sky of 48,406 recurring stories. Each story is represented as a star, positioned by its earliest publication and explorable by location, topic, and time. Visitors can search for words, trace how stories spread between newspapers, and follow individual events across the archive.",
     "image": [
@@ -104,7 +104,7 @@
       "Sara Vergara"
     ],
     "category": [
-      "Major Studio 1"
+      "ms1"
     ],
     "description": "The Daily Cost of Revolution explores the economic realities of everyday life during and after the American Revolution through historical newspaper records. Drawing on price lists, currency reports, bread regulations, and pension records from more than 50,000 newspaper pages, the project examines how war, trade disruptions, and changing monetary values affected the cost and availability of essential goods. An interactive digital newspaper allows readers to explore different regions and decades, compare commodity prices over time, investigate the regulation of bread prices, and measure the purchasing power of Revolutionary War pensions against the cost of basic necessities.",
     "image": [
@@ -129,7 +129,7 @@
       "Lara Washington"
     ],
     "category": [
-      "Major Studio 1"
+      "ms1"
     ],
     "description": "Revolution Migration explores the westward movement of Revolutionary War veterans after independence and the relationship between veteran settlement and the expansion of the United States onto Native lands. Drawing on 78,745 National Archives pension and bounty-land files, historical newspaper advertisements, treaty records, and population data, the project maps veterans’ migration journeys from 1763 to 1840. An interactive cartographic narrative traces individual journeys and reveals broader migration patterns, connecting veteran settlements to land-sale advertisements, changing county boundaries, and Native land cessions.",
     "image": [
@@ -154,7 +154,7 @@
       "Aubrey Wang"
     ],
     "category": [
-      "Major Studio 1"
+      "ms1"
     ],
     "description": "Her Mark follows one woman through the Revolutionary War pension files. Susannah Bates Battles was born in Hingham, Massachusetts, in 1766, lost her father to the war at fifteen, married her stepbrother, had eight children, moved north to Braintree, Vermont, and twice signed a deposition with an X, in 1837 for her mother and in 1845 for a neighbour's son. The X is the only mark she ever made on paper. Her page was found by chance: the most negative page in a random draw scored for sentiment, and the score was wrong. From that page the piece rebuilds her life as a ring, stage by stage, from the records around the file.",
     "image": [
