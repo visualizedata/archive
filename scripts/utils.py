@@ -92,7 +92,7 @@ def extract_data(data_, data_definitions, collection_definitions, optional=[]):
   res_df["author_id"] = res_df["author"].apply(make_author_slug)
   res_df["author"] = res_df["author"].apply(lambda x: [x])
   res_df["title"] = data[data_definitions["project_title"]]
-  res_df["subtitle"] = data_definitions["project_subtitle"] if "project_subtitle" in data_definitions else ""
+  res_df["subtitle"] = data[data_definitions["project_subtitle"]] if "project_subtitle" in data_definitions else ""
   res_df["video"] = ""
   res_df["video"] = res_df["video"].apply(lambda x: [])
   res_df["description"] = data[data_definitions["project_description"]]
@@ -119,7 +119,7 @@ def extract_data(data_, data_definitions, collection_definitions, optional=[]):
   course_col = data_definitions["course_name"] if data_definitions["course_name"] in data else None
   course_cat = collection_definitions["course"]
 
-  res_df["category"] = data[course_col] if course_col and course_cat == "other" else data[data_definitions["course_name"]]
+  res_df["category"] = course_cat if course_cat != "other" else data[course_col] if course_col else data[data_definitions["course_name"]]
   res_df["category"] = res_df["category"].apply(lambda x: [x])
   res_df["year"] = collection_definitions["year"]
 
