@@ -44,5 +44,29 @@
     "title": "Little Stones At My Window",
     "video": [],
     "year": 2026
+  },
+  {
+    "author": [
+      "Lara Washington"
+    ],
+    "category": [
+      "Data Structures"
+    ],
+    "description": "3D web visualization of USDA Culturally Significant Plants and their ethnobotanical connections from the Native American Ethnobotany database.",
+    "image": [
+      "other_2026/larawashington0.png"
+    ],
+    "project_url": "https://psam5505-javascript.github.io/CSP-viz/",
+    "repo_url": "https://github.com/PSAM5505-Javascript/CSP-viz",
+    "student_url": "https://larawashington.com/",
+    "subtitle": "",
+    "tags": [
+      "culture",
+      "environment",
+      "education"
+    ],
+    "title": "Culturally Significant Plants",
+    "video": [],
+    "year": 2026
   }
 ]
