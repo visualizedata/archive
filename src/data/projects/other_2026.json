@@ -78,7 +78,7 @@
     ],
     "description": "Interactive night-time safety map of every walkable street segment in NYC, scored with a Poisson gradient-boosting model on NYPD, 311, MTA and OpenStreetMap data.",
     "image": [
-      "other_2096/trishamohite0.png"
+      "other_2026/trishamohite0.png"
     ],
     "project_url": "https://trisha-mohite.github.io/NightWalk-Safety-NYC-/",
     "repo_url": "https://github.com/Trisha-Mohite/NightWalk-Safety-NYC-",
@@ -102,7 +102,7 @@
     ],
     "description": "An interactive D3 tool for exploring civilian complaints against NYPD officers: look up any of 76 NYC precincts and compare the police side and the victim side with the rest of the city.",
     "image": [
-      "other_2096/trishamohite1.png"
+      "other_2026/trishamohite1.png"
     ],
     "project_url": "https://trisha-mohite.github.io/Know_Your_Precinct/",
     "repo_url": "https://github.com/Trisha-Mohite/Know_Your_Precinct",
